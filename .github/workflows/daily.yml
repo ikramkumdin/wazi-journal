@@ -1,0 +1,35 @@
+name: Daily edition
+
+on:
+  schedule:
+    - cron: "30 3 * * *" # 03:30 UTC = 06:30 in Ethiopia (GitHub may start it a few minutes late)
+  workflow_dispatch: {} # "Run workflow" button for a manual edition
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-edition
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build today's edition
+        run: node scripts/daily.mjs
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: Save it (Vercel redeploys on every push)
+        run: |
+          git config user.name "wazi-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "Daily edition $(TZ=Africa/Addis_Ababa date +%F)"
+          git push
