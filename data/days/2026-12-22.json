@@ -10,8 +10,8 @@
     "date": "2026-12-21"
   },
   "brief": [
-    "Ivanti and Click (formerly ClickDimensions) both took services offline after attackers abused integration credentials to reach Microsoft 365.",
-    "Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 at unchanged prices; Apple patched an iPhone zero-day used in targeted attacks.",
+    "Ivanti and Click (formerly ClickDimensions) both took services offline after attackers abused integration credentials: Ivanti's were used to sign in to Microsoft 365, and Click's across Microsoft 365 or Google Workspace tenants.",
+    "Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 at unchanged prices; Apple patched an iPhone zero-day that may have been used in targeted attacks.",
     "U.S. senators warned about a military buildup on the Ethiopia–Sudan border; Mahmoud Ahmed released what may be his last album."
   ],
   "stories": [
@@ -41,7 +41,7 @@
     },
     {
       "cat": "cyber",
-      "title": "Apple patches an iPhone zero-day used in targeted attacks",
+      "title": "Apple patches an iPhone zero-day that may have been used in attacks",
       "summary": "iOS and iPadOS updates fix CVE-2026-145459, a MobileBackup flaw Apple says may have been exploited against specific people.",
       "why": "Check that work and personal iPhones are on the latest version; in an MDM, list devices still on older builds.",
       "source": "The Hacker News",
@@ -120,7 +120,7 @@
     {
       "cat": "world",
       "title": "Deadly floods in Ecuador after El Niño rains",
-      "summary": "Flash floods in Manabí province have killed at least nine people, and searches continue for the missing.",
+      "summary": "Flash floods in Manabí province killed at least 12 people, nine in San Vicente and three in Manta, and searches continue for the missing.",
       "source": "PBS News / AP",
       "url": "https://www.pbs.org/newshour/world/ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-nino-unleash-deadly-flooding",
       "date": "2026-12-19"
