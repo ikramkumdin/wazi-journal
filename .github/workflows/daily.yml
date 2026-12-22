@@ -33,8 +33,8 @@ jobs:
           WAZI_FORCE: ${{ inputs.force && '1' || '' }}
       - name: Save it (Vercel redeploys on every push)
         run: |
-          git config user.name "wazi-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Ekram Kumdin"
+          git config user.email "bintkumdin@gmail.com" # your own author, so Vercel Hobby deploys it
           git add data
           if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
           git commit -m "Daily edition $(TZ=Africa/Addis_Ababa date +%F)"
