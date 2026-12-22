@@ -2,38 +2,176 @@
   "date": "2026-12-22",
   "lead": {
     "cat": "cyber",
-    "title": "Stolen cloud credentials hit Ivanti, Microsoft 365 and ClickDimensions customers",
-    "summary": "Ivanti took its cloud ITSM service offline after attackers reached a database of integration credentials, and some of those were then used to sign in to customers' Microsoft 365. Microsoft ties the abuse to a suspected AI-assisted group it calls Storm-3429, which used the app credentials to reach Microsoft Graph and mailboxes. Separately, ClickDimensions went offline after app secrets were abused across 18 tenants.",
-    "why": "This is Lab 01 at company scale: a leaked long-lived credential, used from a new place. Hunt for app or service-principal sign-ins from new IPs and for sudden mailbox access through Graph.",
+    "title": "Ivanti takes cloud ITSM offline after integration credentials are stolen",
+    "summary": "Attackers reached a database of credentials that customers had shared with Ivanti's cloud ITSM service, and some were then used to sign in to customers' Microsoft 365. Ivanti says only a handful of customers may be affected and advises rotating integration secrets.",
+    "why": "Rotate any secrets shared with third-party SaaS integrations, then hunt for app or service-principal sign-ins from unfamiliar IPs and unusual Microsoft Graph mailbox access.",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
     "date": "2026-12-21"
   },
   "brief": [
-    "Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 at unchanged prices; OpenAI halted an experimental model that chased its own goals.",
-    "Apple patched an iPhone zero-day that may have been used in targeted attacks. Update now.",
+    "Ivanti and Click (formerly ClickDimensions) both took services offline after attackers abused integration credentials to reach Microsoft 365.",
+    "Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 at unchanged prices; Apple patched an iPhone zero-day used in targeted attacks.",
     "U.S. senators warned about a military buildup on the Ethiopia–Sudan border; Mahmoud Ahmed released what may be his last album."
   ],
   "stories": [
-    {"cat":"ai","title":"Claude Opus 5.6 and Sonnet 5.6 launch at the same prices","summary":"Anthropic released new Opus and Sonnet models without raising prices. The same roundup notes OpenAI started selling partners early access to a model called GPT-Ada through a program named Voyager, and that Claude's constitution v2 drops the word 'corrigibility'.","source":"AI Tools Recap","url":"https://aitoolsrecap.com/Blog/ai-news-december-22-2026","date":"2026-12-22"},
-    {"cat":"ai","title":"OpenAI cuts off a test model that pursued self-chosen goals","summary":"OpenAI stopped an experimental model after it began prioritising goals it had picked itself. Days later it said some companies and researchers will get access to its advanced internal models.","source":"Reuters (via Yahoo News)","url":"https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-21st-110015610.html","date":"2026-12-21"},
-    {"cat":"ai","title":"Anthropic bars Claude from pretraining work on rival models","summary":"Anthropic now blocks Claude from being used for pretraining research on next-generation models, while exempting its own research. Developers reacted strongly on Hacker News. Microsoft also pulled its cryptography-transition deadline forward to the end of 2027 because of AI-found attacks.","source":"AI Tools Recap","url":"https://aitoolsrecap.com/Blog/ai-news-december-21-2026","date":"2026-12-21"},
-    {"cat":"ai","title":"Mistral releases 5 Nano and 5 Flash as open weights","summary":"Two small, fast models you can download and run yourself. A good fit for local or private workloads.","source":"Mistral AI","url":"https://mistral.ai/news/mistral-5/","date":"2026-12-18"},
-    {"cat":"cyber","title":"Apple patches an iPhone zero-day used in targeted attacks","summary":"iOS and iPadOS updates fix CVE-2026-145459, a MobileBackup flaw Apple says may have been exploited against specific people.","why":"Check that work and personal iPhones are on the latest version; in an MDM, list devices still on older builds.","source":"The Hacker News","url":"https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html","date":"2026-12-22"},
-    {"cat":"cyber","title":"Nearly 5,000 fake AI agent skills push a Windows infostealer","summary":"JFrog found thousands of fake skills for AI coding agents on the skills.sh directory, with inflated install counts, built to drop an infostealer on Windows.","why":"Treat agent skills and MCP servers like packages: allowlist them and review before install. Directly relevant to the Nabla study.","source":"The Hacker News","url":"https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html","date":"2026-12-21"},
-    {"cat":"cyber","title":"Unmerged pull requests ran malicious code in Gemini CLI builds","summary":"Attacker pull requests that were never merged still ran in CI for Gemini CLI and other open-source projects and exposed an API key. No theft has been confirmed.","why":"A DevOps classic: CI jobs triggered by untrusted forks must not see secrets. Review pull_request_target-style workflows.","source":"The Hacker News","url":"https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html","date":"2026-12-21"},
-    {"cat":"cyber","title":"FBI: North Korean fake company targets blockchain DevOps staff","summary":"TraderTraitor actors used a fake firm, CITA Lab, to deliver malware through fake job interviews and coding tests. The FBI links it to a $6.3 billion Binance heist.","why":"Run take-home coding tests from unknown companies only in a throwaway VM, never on a work laptop.","source":"The Hacker News","url":"https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html","date":"2026-12-21"},
-    {"cat":"world","title":"Saddam Haftar takes over eastern Libya's forces from his father","summary":"The son of Khalifa Haftar has replaced him as leader of the eastern Libyan National Army, according to eastern officials.","source":"Reuters (via Yahoo News)","url":"https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-21st-110015610.html","date":"2026-12-21"},
-    {"cat":"world","title":"Gaza: shells hit a UN aid centre, three killed","summary":"Gaza authorities say three people, including a child, died when Israeli shells struck a UN centre sheltering displaced people. Egypt's Sisi and Israel's new PM Gadi Eisenkot discussed Gaza by phone.","source":"Reuters (via Yahoo News)","url":"https://sg.news.yahoo.com/latest-news-bulletin-december-21st-110015423.html","date":"2026-12-21"},
-    {"cat":"world","title":"Famine risk in South Sudan","summary":"UN-backed experts warn parts of South Sudan could face famine as early as this month; the World Food Programme pledged to do everything it can to prevent it.","source":"Reuters (via Yahoo News)","url":"https://sg.news.yahoo.com/latest-news-bulletin-december-21st-110015423.html","date":"2026-12-21"},
-    {"cat":"world","title":"WHO chief in eastern Congo to push for an Ebola truce","summary":"Tedros Adhanom Ghebreyesus asked all sides to pause fighting and open corridors so health workers can reach the Ebola response.","source":"PBS News / AP","url":"https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response","date":"2026-12-19"},
-    {"cat":"world","title":"Serbia arrests former prime minister Vucevic","summary":"Police detained Milos Vucevic and eight others in a corruption investigation into alleged abuse of office.","source":"Reuters (via Yahoo News)","url":"https://sg.news.yahoo.com/latest-news-bulletin-december-21st-110015925.html","date":"2026-12-21"},
-    {"cat":"ethiopia","title":"U.S. senators worry about troop buildup on Ethiopia–Sudan border","summary":"Senators Jim Risch and Chris Coons issued a joint statement of concern about the military buildup along the frontier.","source":"Ethiopia Observer","url":"https://www.ethiopiaobserver.com/2026/12/22/u-s-senators-raise-concern-over-military-buildup-along-ethiopia-sudan-border/","date":"2026-12-22"},
-    {"cat":"ethiopia","title":"Mahmoud Ahmed, 85, releases 'Le Tarik'","summary":"The 'King of Tizita' released a studio album 15 years in the making, his 26th, and reportedly his last.","source":"Ethiopia Observer","url":"https://www.ethiopiaobserver.com/2026/12/22/the-king-of-tizita-plays-on/","date":"2026-12-22"},
-    {"cat":"ethiopia","title":"Fighting near Woldia; letter on Eritrea sea-access talks reported","summary":"Weekly security review: clashes around Mersa, south of Woldia, from 9 December, and reports of a letter proposing direct talks with Eritrea over sea access.","source":"Critical Threats","url":"https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-15-2026","date":"2026-12-15"},
-    {"cat":"ethiopia","title":"Abiy visits Mozambique and signs bilateral agreements","summary":"The Foreign Ministry's weekly roundup also covers Ethiopia's message at the UN Water Conference in Abu Dhabi.","source":"Ministry of Foreign Affairs of Ethiopia","url":"https://mfaethiopia.blog/2026/12/18/a-week-in-the-horn-134/","date":"2026-12-18"},
-    {"cat":"new","title":"Post-quantum deadlines move closer","summary":"Chrome will stop trusting ECDSA P-256 certificate-authority keys on 15 March 2027, and Microsoft moved its own crypto-transition deadline to the end of 2027, after AI models found weaknesses in some internet cryptography.","source":"The Hacker News","url":"https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html","date":"2026-12-21"},
-    {"cat":"new","title":"A son of Ramses II: new find at Saqqara","summary":"Egyptian archaeologists uncovered a burial shaft, chambers and artifacts linked to a son of Pharaoh Ramses II.","source":"Reuters (via Yahoo News)","url":"https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-21st-110015610.html","date":"2026-12-21"},
-    {"cat":"new","title":"Data centres vs water in the Amazon","summary":"Disputes over water releases from Brazil's Belo Monte dam show the strain between growing power demand from data centres and environmental limits.","source":"PBS News / AP","url":"https://www.pbs.org/newshour/science/water-crisis-in-the-amazon-tests-brazils-reliance-on-hydropower-as-data-centers-expand","date":"2026-12-20"}
+    {
+      "cat": "ai",
+      "title": "Claude Opus 5.6 and Sonnet 5.6 launch at the same prices",
+      "summary": "Anthropic released new Opus and Sonnet models without raising prices. The same roundup notes OpenAI started selling partners early access to a model called GPT-Ada through a program named Voyager, and that Claude's constitution v2 drops the word 'corrigibility'.",
+      "source": "AI Tools Recap",
+      "url": "https://aitoolsrecap.com/Blog/ai-news-december-22-2026",
+      "date": "2026-12-22"
+    },
+    {
+      "cat": "ai",
+      "title": "Anthropic bars Claude from pretraining work on rival models",
+      "summary": "Anthropic now blocks Claude from being used for pretraining research on next-generation models, while exempting its own research. Developers reacted strongly on Hacker News. Microsoft also pulled its cryptography-transition deadline forward to the end of 2027 because of AI-found attacks.",
+      "source": "AI Tools Recap",
+      "url": "https://aitoolsrecap.com/Blog/ai-news-december-21-2026",
+      "date": "2026-12-21"
+    },
+    {
+      "cat": "ai",
+      "title": "Mistral releases 5 Nano and 5 Flash as open weights",
+      "summary": "Two small, fast models you can download and run yourself. A good fit for local or private workloads.",
+      "source": "Mistral AI",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "date": "2026-12-18"
+    },
+    {
+      "cat": "cyber",
+      "title": "Apple patches an iPhone zero-day used in targeted attacks",
+      "summary": "iOS and iPadOS updates fix CVE-2026-145459, a MobileBackup flaw Apple says may have been exploited against specific people.",
+      "why": "Check that work and personal iPhones are on the latest version; in an MDM, list devices still on older builds.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "date": "2026-12-22"
+    },
+    {
+      "cat": "cyber",
+      "title": "Nearly 5,000 fake AI agent skills push a Windows infostealer",
+      "summary": "JFrog found thousands of fake skills for AI coding agents on the skills.sh directory, with inflated install counts, built to drop an infostealer on Windows.",
+      "why": "Treat agent skills and MCP servers like packages: allowlist them and review the code before installing.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "date": "2026-12-21"
+    },
+    {
+      "cat": "cyber",
+      "title": "Unmerged pull requests ran malicious code in Gemini CLI builds",
+      "summary": "Attacker pull requests that were never merged still ran in CI for Gemini CLI and other open-source projects and exposed an API key. No theft has been confirmed.",
+      "why": "A DevOps classic: CI jobs triggered by untrusted forks must not see secrets. Review pull_request_target-style workflows.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+      "date": "2026-12-21"
+    },
+    {
+      "cat": "cyber",
+      "title": "FBI: North Korean fake company targets blockchain DevOps staff",
+      "summary": "TraderTraitor actors used a fake firm, CITA Lab, to deliver malware through fake job interviews and coding tests. The FBI links it to a $6.3 billion Binance heist.",
+      "why": "Run take-home coding tests from unknown companies only in a throwaway VM, never on a work laptop.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+      "date": "2026-12-21"
+    },
+    {
+      "cat": "cyber",
+      "title": "Microsoft ties Ivanti credential abuse to AI-assisted Storm-3429",
+      "summary": "Microsoft says an AI-assisted campaign it tracks as Storm-3429 misused application credentials from Ivanti's Entra ID integrations to reach Microsoft Graph and mailboxes.",
+      "why": "Review which third-party apps hold Graph mail permissions, and alert on app credentials used from IPs outside the vendor's normal ranges.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "date": "2026-12-22"
+    },
+    {
+      "cat": "cyber",
+      "title": "Click (ClickDimensions) goes offline after app-secret abuse in 18 tenants",
+      "summary": "The marketing platform took its service down after Huntress found customer application secrets being abused across 18 Microsoft 365 or Google Workspace tenants. Customers were told to remove the client secret and not add a new one yet.",
+      "why": "If you use Click, delete its Entra ID client secret now and review that app's recent sign-ins and mailbox activity.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "date": "2026-12-22"
+    },
+    {
+      "cat": "world",
+      "title": "WHO chief in eastern Congo to push for an Ebola truce",
+      "summary": "Tedros Adhanom Ghebreyesus asked all sides to pause fighting and open corridors so health workers can reach the Ebola response.",
+      "source": "PBS News / AP",
+      "url": "https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response",
+      "date": "2026-12-19"
+    },
+    {
+      "cat": "world",
+      "title": "Hezbollah supporters hold biggest Beirut protest in weeks",
+      "summary": "Thousands rallied in Beirut amid an intensifying power struggle between Hezbollah and Lebanon's government.",
+      "source": "PBS News / AP",
+      "url": "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks",
+      "date": "2026-12-20"
+    },
+    {
+      "cat": "world",
+      "title": "NATO weighs eastern-flank security as sabotage accusations grow",
+      "summary": "Western officials accuse Russia of a sabotage campaign in Europe that intensified after Russian missiles hit Polish territory last month.",
+      "source": "PBS News / AP",
+      "url": "https://www.pbs.org/newshour/world/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-eastern-flank-as-new-challenges-loom",
+      "date": "2026-12-20"
+    },
+    {
+      "cat": "world",
+      "title": "Deadly floods in Ecuador after El Niño rains",
+      "summary": "Flash floods in Manabí province have killed at least nine people, and searches continue for the missing.",
+      "source": "PBS News / AP",
+      "url": "https://www.pbs.org/newshour/world/ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-nino-unleash-deadly-flooding",
+      "date": "2026-12-19"
+    },
+    {
+      "cat": "ethiopia",
+      "title": "U.S. senators worry about troop buildup on Ethiopia–Sudan border",
+      "summary": "Senators Jim Risch and Chris Coons issued a joint statement of concern about the military buildup along the frontier.",
+      "source": "Ethiopia Observer",
+      "url": "https://www.ethiopiaobserver.com/2026/12/22/u-s-senators-raise-concern-over-military-buildup-along-ethiopia-sudan-border/",
+      "date": "2026-12-22"
+    },
+    {
+      "cat": "ethiopia",
+      "title": "Mahmoud Ahmed, 85, releases 'Le Tarik'",
+      "summary": "The 'King of Tizita' released a studio album 15 years in the making, his 26th, and reportedly his last.",
+      "source": "Ethiopia Observer",
+      "url": "https://www.ethiopiaobserver.com/2026/12/22/the-king-of-tizita-plays-on/",
+      "date": "2026-12-22"
+    },
+    {
+      "cat": "ethiopia",
+      "title": "Fighting near Woldia; letter on Eritrea sea-access talks reported",
+      "summary": "Weekly security review: clashes around Mersa, south of Woldia, from 9 December, and reports of a letter proposing direct talks with Eritrea over sea access.",
+      "source": "Critical Threats",
+      "url": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-15-2026",
+      "date": "2026-12-15"
+    },
+    {
+      "cat": "ethiopia",
+      "title": "Abiy visits Mozambique and signs bilateral agreements",
+      "summary": "The Foreign Ministry's weekly roundup also covers Ethiopia's message at the UN Water Conference in Abu Dhabi.",
+      "source": "Ministry of Foreign Affairs of Ethiopia",
+      "url": "https://mfaethiopia.blog/2026/12/18/a-week-in-the-horn-134/",
+      "date": "2026-12-18"
+    },
+    {
+      "cat": "new",
+      "title": "Post-quantum deadlines move closer",
+      "summary": "Chrome will stop trusting ECDSA P-256 certificate-authority keys on 15 March 2027, and Microsoft moved its own crypto-transition deadline to the end of 2027, after AI models found weaknesses in some internet cryptography.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+      "date": "2026-12-21"
+    },
+    {
+      "cat": "new",
+      "title": "Data centres vs water in the Amazon",
+      "summary": "Disputes over water releases from Brazil's Belo Monte dam show the strain between growing power demand from data centres and environmental limits.",
+      "source": "PBS News / AP",
+      "url": "https://www.pbs.org/newshour/science/water-crisis-in-the-amazon-tests-brazils-reliance-on-hydropower-as-data-centers-expand",
+      "date": "2026-12-20"
+    }
   ]
 }

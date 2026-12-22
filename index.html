@@ -6,6 +6,13 @@
 <title>Wazi Journal</title>
 <meta name="claude:search" content="Wazi Journal, a personal daily news brief on AI, technology, cybersecurity, world affairs and Ethiopia. Each morning's edition has a top story, a 30-second overview and short summaries with links to the full articles, plus saved stories, weekly and monthly highlights and an archive. Warm cream, deep green and burnt orange design with an Ethiopian geometric border and a photo of a limestone cave; reads like a magazine news app on a phone.">
 <meta name="theme-color" content="#0e3b35">
+<meta name="description" content="Wazi Journal: the world, thoughtfully told. A short morning brief on AI, cybersecurity, world affairs and Ethiopia, with a link to every full story.">
+<meta property="og:title" content="Wazi Journal">
+<meta property="og:description" content="The world, thoughtfully told. A short morning brief on AI, cybersecurity, world affairs and Ethiopia.">
+<meta property="og:image" content="https://wazi-journal.vercel.app/og.jpg">
+<meta property="og:url" content="https://wazi-journal.vercel.app/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="/manifest.json">
 <link rel="icon" href="/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
@@ -14,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Jost:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f7f0e5,#0d1a18);--card:light-dark(#fffaf2,#132420);--ink:light-dark(#10201d,#f3ead9);--mute:light-dark(#5e6a64,#a9b3ab);--rule:light-dark(#e4d8c6,#26372f);--green:light-dark(#0e3b35,#7fc4b5);--deep:#0e3b35;--orange:light-dark(#c4622d,#e88a55);--soft:light-dark(#efe5d4,#1a2d28);--pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Crect width='32' height='32' fill='%23f7f0e5'/%3E%3Cpath d='M0 16L8 4l8 12 8-12 8 12M0 28l8-12 8 12 8-12 8 12' fill='none' stroke='%230e3b35' stroke-width='3'/%3E%3Cpath d='M16 10l3 4-3 4-3-4zM0 10l3 4-3 4M32 10l-3 4 3 4' fill='%23c4622d'/%3E%3C/svg%3E")}
+:root{color-scheme:light dark;--bg:light-dark(#f7f0e5,#0d1a18);--card:light-dark(#fffaf2,#132420);--ink:light-dark(#10201d,#f3ead9);--mute:light-dark(#5e6a64,#a9b3ab);--rule:light-dark(#e4d8c6,#26372f);--green:light-dark(#0e3b35,#7fc4b5);--deep:#0e3b35;--orange:light-dark(#a5501f,#e88a55);--soft:light-dark(#efe5d4,#1a2d28);--pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Crect width='32' height='32' fill='%23f7f0e5'/%3E%3Cpath d='M0 16L8 4l8 12 8-12 8 12M0 28l8-12 8 12 8-12 8 12' fill='none' stroke='%230e3b35' stroke-width='3'/%3E%3Cpath d='M16 10l3 4-3 4-3-4zM0 10l3 4-3 4M32 10l-3 4 3 4' fill='%23c4622d'/%3E%3C/svg%3E")}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Jost,system-ui,sans-serif;overflow-x:clip}
@@ -42,11 +49,17 @@ svg.i{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .hr{width:90px;height:3px;background:var(--orange);margin:16px 0 10px}
 @media(max-width:760px){
  .hero{display:block;min-height:0}
- .art{position:relative;inset:auto;height:210px;-webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent);mask-image:linear-gradient(to bottom,#000 70%,transparent)}
+ .art{position:relative;inset:auto;height:120px;-webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent);mask-image:linear-gradient(to bottom,#000 70%,transparent)}
  .stripe{display:none}
- .brand{padding:6px 18px 24px}
- .tagline{margin-top:10px}
+ .brand{padding:4px 18px 16px}
+ .word{font-size:52px}
+ .tagline{font-size:24px;margin:8px 0 0}
+ .sub,.hr,.brand>.tag:last-child{display:none}
 }
+body.inner .hero{min-height:0}
+body.inner .art,body.inner .stripe,body.inner .brand>:not(.word){display:none}
+body.inner .brand{padding:14px 18px 12px}
+body.inner .word{font-size:40px}
 </style>
 <header class="hero">
   <div class="art" aria-hidden="true">
@@ -162,14 +175,14 @@ const ICON={
  all:'<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>',
  save:'<path d="M7 4h10v17l-5-4-5 4z"/>'};
 const CATS={ai:"AI & Tech",cyber:"Cybersecurity",world:"World",ethiopia:"Ethiopia",new:"New & next"};
-const COL={ai:"#0e3b35",cyber:"#c4622d",world:"#24507a",ethiopia:"#9a6b12",new:"#6a4a7a"};
+const COL={ai:"#0e3b35",cyber:"#a5501f",world:"#24507a",ethiopia:"#9a6b12",new:"#6a4a7a"};
 const ORDER=["ai","cyber","world","ethiopia","new"];
 const ic=(k,c="i")=>`<svg class="${c}" viewBox="0 0 24 24" aria-hidden="true">${ICON[k]||""}</svg>`;
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>/^https?:\/\//i.test(u||"")?esc(u):"#";
 const fmt=(d,o={weekday:"long",day:"numeric",month:"long",year:"numeric"})=>{const[y,m,dd]=String(d).split("-").map(Number);return new Date(y,m-1,dd||1).toLocaleDateString(undefined,o)};
 const view=document.getElementById("view");
-let idx=null,cache={},filter="all",rows=[],current=[];
+let idx=null,cache={},filter="all",rows=[],current=[],lead=null;
 
 const store={get(){try{return JSON.parse(localStorage.getItem("wazi-saved")||"[]")}catch(e){return[]}},set(v){try{localStorage.setItem("wazi-saved",JSON.stringify(v))}catch(e){}}};
 const isSaved=u=>store.get().some(s=>s.url===u&&u);
@@ -190,24 +203,36 @@ function wire(list){
     const t=e.target.closest(".tile");
     if(t){filter=t.dataset.f;view.querySelectorAll(".tile").forEach(x=>x.setAttribute("aria-pressed",x.dataset.f===filter));draw();return}
     const b=e.target.closest(".save");
-    if(b){const s=current[+b.dataset.i];if(!s)return;let v=store.get();if(v.some(x=>x.url===s.url)){v=v.filter(x=>x.url!==s.url);b.setAttribute("aria-pressed","false")}else{v.push(s);b.setAttribute("aria-pressed","true")}store.set(v);if(location.hash==="#saved")route()}
+    if(b){const s=b.dataset.i==="-1"?lead:current[+b.dataset.i];if(!s)return;let v=store.get();if(v.some(x=>x.url===s.url)){v=v.filter(x=>x.url!==s.url);b.setAttribute("aria-pressed","false")}else{v.push(s);b.setAttribute("aria-pressed","true")}store.set(v);if(location.hash==="#saved")route()}
   };
 }
 
 async function day(date){
   const entry=idx.days.find(d=>d.date===date)||idx.days[idx.days.length-1];
   if(!entry){view.innerHTML=`<p class="empty">No editions yet.</p>`;return}
-  const d=await get(entry.file),L=d.lead,h=new Date().getHours();
+  const d=await get(entry.file),L=d.lead,h=new Date().getHours();lead=L;
   setRows([L,...d.stories]);
   const greet=entry===idx.days[idx.days.length-1]?(h<12?"Good morning.":h<18?"Good afternoon.":"Good evening."):"From the archive.";
   view.innerHTML=`<div class="tag">${esc(fmt(d.date,{weekday:"long",month:"long",day:"numeric"}))} · Daily edition</div><h2 class="hello">${greet} Here's what matters.</h2>
-  <div class="top"><article class="lead"><div class="body"><span class="pill">Top story</span><h2>${esc(L.title)}</h2><p>${esc(L.summary)}</p>${L.why?`<p class="why"><b>Detection angle.</b> ${esc(L.why)}</p>`:""}<a class="more" href="${safeUrl(L.url)}" target="_blank" rel="noopener">Read more at ${esc(L.source)} →</a></div><div class="side">${ic(L.cat)}</div></article>
+  <div class="top"><article class="lead"><div class="body"><span class="pill">Top story</span><h2>${esc(L.title)}</h2><p>${esc(L.summary)}</p>${L.why?`<p class="why"><b>Detection angle.</b> ${esc(L.why)}</p>`:""}<div class="meta"><a class="more" href="${safeUrl(L.url)}" target="_blank" rel="noopener">Read more at ${esc(L.source)} →</a><button class="save" data-i="-1" aria-pressed="${isSaved(L.url)}" aria-label="Save top story">${ic("save")}</button></div></div><div class="side">${ic(L.cat)}</div></article>
   <aside class="quick"><h3>In 30 seconds</h3><ol>${d.brief.map(b=>`<li>${esc(b)}</li>`).join("")}</ol><div class="n">${d.stories.length+1} stories in today's edition</div></aside></div>
   <div class="bar"><h2>The daily brief</h2></div>${tiles()}<div id="list">${listHTML(d.stories)}</div>`;
   wire(d.stories);
 }
 
+async function monthSoFar(){
+  const last=idx.days[idx.days.length-1];if(!last)return false;
+  const ym=last.date.slice(0,7);
+  if(idx.months.some(m=>m.id===ym))return false;
+  const days=(await Promise.all(idx.days.filter(d=>d.date.startsWith(ym)).map(d=>get(d.file).catch(()=>null)))).filter(Boolean);
+  const leads=days.map(d=>d.lead).filter(Boolean).reverse();
+  setRows(leads);
+  view.innerHTML=`<div class="tag">This month so far</div><h2 class="hello">${esc(fmt(ym+"-01",{month:"long",year:"numeric"}))}</h2><p class="note">The top story of each day so far. The full monthly highlights are written on the 1st.</p><div class="bar"><h2>Top stories</h2></div>${tiles()}<div id="list">${listHTML(leads)}</div>`;
+  wire(leads);return true;
+}
+
 async function digest(kind,id){
+  if(kind==="month"&&!id&&await monthSoFar())return;
   const list=idx[kind==="week"?"weeks":"months"];
   if(!list.length){setRows([]);view.innerHTML=`<div class="tag">Highlights of the ${kind}</div><p class="empty">${kind==="week"?"Weekly highlights are written every Sunday.":"December's highlights arrive on 1 January."}</p>`;return}
   const entry=list.find(w=>w.id===id)||list[list.length-1],w=await get(entry.file);
@@ -233,6 +258,7 @@ async function route(){
   const tab=h.startsWith("week")?"week":h.startsWith("month")?"month":h==="saved"?"saved":h==="archive"?"archive":"today";
   document.querySelectorAll("#nav a").forEach(a=>{if(a.getAttribute("href")==="#"+tab)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
   filter="all";
+  document.body.classList.toggle("inner",!(tab==="today"&&!h.startsWith("d-")));
   try{
     if(!idx)idx=await get("data/index.json");
     if(tab==="today")await day(h.startsWith("d-")?h.slice(2):null);

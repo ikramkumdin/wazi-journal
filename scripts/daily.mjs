@@ -140,7 +140,7 @@ async function claude(prompt, maxTokens = 6000) {
 const trim = (s, n) => (s.length <= n ? s : s.slice(0, s.lastIndexOf(" ", n)).replace(/[,;:.\s]+$/, "") + "…");
 const asStory = (c, extra = {}) => ({ cat: c.cat, title: c.title, summary: trim(c.desc || c.title, 230), source: c.source, url: c.url, date: c.time ? ymd(new Date(c.time)) : TODAY, ...extra });
 
-const RULES = `Ekram is a DevOps engineer in Ethiopia learning detection engineering (AWS, CloudTrail, SIEM). He reads this on his phone each morning.`;
+const RULES = `You write Wazi Journal, a public morning news brief read on phones by engineers and curious readers, with a focus on DevOps and security people. Write for any reader: no personal notes, no references to courses, labs or private projects. Only state what the item itself supports; if a detail is not in the item, leave it out.`;
 
 async function buildEdition(cands) {
   const byId = new Map(cands.map((c) => [c.id, c]));
