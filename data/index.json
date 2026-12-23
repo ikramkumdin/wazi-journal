@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "days": [
     {
       "date": "2026-12-22",
       "file": "data/days/2026-12-22.json",
       "headline": "Ivanti takes cloud ITSM offline after integration credentials are stolen"
+    },
+    {
+      "date": "2026-12-23",
+      "file": "data/days/2026-12-23.json",
+      "headline": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats"
     }
   ],
   "weeks": [

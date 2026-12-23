@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-23",
+  "lead": {
+    "cat": "cyber",
+    "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+    "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer…",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+    "date": "2026-12-23"
+  },
+  "brief": [
+    "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+    "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire"
+  ],
+  "stories": [
+    {
+      "cat": "ai",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "source": "AI News & Artificial Intelligence",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "date": "2026-12-23"
+    },
+    {
+      "cat": "ai",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist…",
+      "source": "AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "date": "2026-12-23"
+    },
+    {
+      "cat": "ai",
+      "title": "AI agents are asking questions about their consciousness",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "source": "AI News & Artificial Intelligence",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "date": "2026-12-22"
+    },
+    {
+      "cat": "ai",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should…",
+      "source": "AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "date": "2026-12-22"
+    },
+    {
+      "cat": "cyber",
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+      "date": "2026-12-23"
+    },
+    {
+      "cat": "cyber",
+      "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+      "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according…",
+      "source": "The Record from Recorded Future News",
+      "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+      "date": "2026-12-22"
+    },
+    {
+      "cat": "cyber",
+      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+      "date": "2026-12-23"
+    },
+    {
+      "cat": "world",
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23"
+    },
+    {
+      "cat": "world",
+      "title": "Are the US and Israel shifting strategy in the war on Iran?",
+      "summary": "Analysts say sanctions, assassinations and sabotage could become central to efforts to weaken Iran.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
+      "date": "2026-12-23"
+    },
+    {
+      "cat": "world",
+      "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+      "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
+      "source": "NPR Topics: World",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+      "date": "2026-12-23"
+    },
+    {
+      "cat": "world",
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23"
+    },
+    {
+      "cat": "ethiopia",
+      "title": "Sudan completes the closure of its borders with Ethiopia and intensifies its raids in Kordofan and the Blue Nile",
+      "summary": "Sudan completes the closure of its borders with Ethiopia and intensifies its raids in Kordofan and the Blue Nile &nbsp;&nbsp; جريدة القدس",
+      "source": "جريدة القدس",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZW1INXJrZ0FCQ1RSNHB3dXJ2cXlJdlF5SG1UMVR1T2diakZKQVU0T2tZN1VYYjU4bjJhZURJTzQ0emNtMXk2TTl3dlk2bGtZWlJkTUVsSGVRRDE4enFnNDNOYzc2TVJkMnpQa0RhT0E2RnZLdHlyNVFzWkxPUzhqa1loS2I2cHpZNUN0Q2s1emxWbEhFMEhmeTdHWmY2ZzdIYVRHdlFUNXN1MUdNZDFNNg?oc=5",
+      "date": "2026-12-23"
+    },
+    {
+      "cat": "ethiopia",
+      "title": "Ethio Telecom extends sponsorship of Great Ethiopian Run facing series",
+      "summary": "Ethio Telecom extends sponsorship of Great Ethiopian Run facing series &nbsp;&nbsp; Telecompaper",
+      "source": "Telecompaper",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWVJsM1VEWkJVQ0RrYmUtQUhPVU8yUXFWWW5rT1JDNzhjMUdmVU1GdkhyR3hrTFhJQ0Rib3c5T1paY1JuWmRudjJ2TXBzTjNhTVNCTUFmakFrTDBGaERydTVFY1NDbGo3ODhWZTM3OXFiU0dUaUN1enRVOG9jNG9KamRLaTBZYUtzb2R6NWl5SU14amtqbzJ4Z3VpbTZMNGVjVnd6OEhSVjZ4ekNNRkF5aVBlYw?oc=5",
+      "date": "2026-12-23"
+    },
+    {
+      "cat": "ethiopia",
+      "title": "The son of an Ethiopian refugee behind Denmark’s “zero refugees” policy",
+      "summary": "Denmark has one of Europe’s toughest immigration systems and is now among five EU countries—alongside Austria, Germany, Greece and the Netherlands—backing up plans to set up Europe’s first “return hub” in Rwanda for people whose…",
+      "source": "Ethiopia Observer",
+      "url": "https://www.ethiopiaobserver.com/2026/12/21/the-son-of-an-ethiopian-refugee-behind-denmarks-zero-refugees-policy/",
+      "date": "2026-12-21"
+    },
+    {
+      "cat": "ethiopia",
+      "title": "East African nation seeks $22.5 billion from Egypt over alleged obstruction of 23 Nile water projects",
+      "summary": "East African nation seeks $22.5 billion from Egypt over alleged obstruction of 23 Nile water projects &nbsp;&nbsp; Business Insider Africa",
+      "source": "Business Insider Africa",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMUM3eWRYWGJhTVlFZzRQOXQtX3lpSUNLMDhFNVhqb0lyeFNqNVhUNXBjNE03WlVBQ2tKS2R2NHJpWEVtX1BqTmFNWDVkNl9UZlBTcjdmVWhzWHZhYzJqd0Q5eFI3TXFhZHFjcmdWV013eG1KTmhKaHBPZ1JjMzY0S2l6eDYxZzBXaUVIYWU3cFVTX2ZFUUE1M1JXaWRTcG9kLVB2U25WMlgxcUwtaDFTNGhLSjNyeHh4Tk9vaGpOVXNSTFNMYXktUVRseUs2Q1R4ZnBGTm9ZZDFYQQ?oc=5",
+      "date": "2026-12-23"
+    },
+    {
+      "cat": "new",
+      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+      "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+      "date": "2026-12-23"
+    },
+    {
+      "cat": "new",
+      "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+      "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that…",
+      "source": "Top Technology News",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+      "date": "2026-12-22"
+    },
+    {
+      "cat": "new",
+      "title": "Batteries will soon be providing much of the power you use at home",
+      "summary": "Vast amounts of battery storage are helping to balance power grids and store surplus renewable energy for use later, and global capacity is set to grow 10-fold in the next decade",
+      "source": "New Scientist",
+      "url": "https://www.newscientist.com/article/2601148-2027-will-be-the-year-batteries-start-providing-much-of-your-power/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026-12-23"
+    },
+    {
+      "cat": "new",
+      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+      "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+      "date": "2026-12-23"
+    }
+  ],
+  "by": "feeds"
+}
