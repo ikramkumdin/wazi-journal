@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "days": [
     {
       "date": "2026-12-22",
@@ -10,6 +10,11 @@
       "date": "2026-12-23",
       "file": "data/days/2026-12-23.json",
       "headline": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats"
+    },
+    {
+      "date": "2026-12-24",
+      "file": "data/days/2026-12-24.json",
+      "headline": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure"
     }
   ],
   "weeks": [
