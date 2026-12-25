@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "days": [
     {
       "date": "2026-12-22",
@@ -15,6 +15,11 @@
       "date": "2026-12-24",
       "file": "data/days/2026-12-24.json",
       "headline": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure"
+    },
+    {
+      "date": "2026-12-25",
+      "file": "data/days/2026-12-25.json",
+      "headline": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords"
     }
   ],
   "weeks": [

@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-25",
+  "lead": {
+    "cat": "cyber",
+    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It…",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "date": "2026-12-25"
+  },
+  "brief": [
+    "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds"
+  ],
+  "stories": [
+    {
+      "cat": "ai",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "source": "AI News & Artificial Intelligence",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "date": "2026-12-25"
+    },
+    {
+      "cat": "ai",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the…",
+      "source": "AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "date": "2026-12-24"
+    },
+    {
+      "cat": "ai",
+      "title": "Why tech made us feel insane this year",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "source": "AI News & Artificial Intelligence",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "date": "2026-12-24"
+    },
+    {
+      "cat": "ai",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're…",
+      "source": "AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "date": "2026-12-24"
+    },
+    {
+      "cat": "cyber",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "date": "2026-12-24"
+    },
+    {
+      "cat": "cyber",
+      "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+      "summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
+      "source": "The Record from Recorded Future News",
+      "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+      "date": "2026-12-24"
+    },
+    {
+      "cat": "cyber",
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+      "date": "2026-12-24"
+    },
+    {
+      "cat": "world",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-25"
+    },
+    {
+      "cat": "world",
+      "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+      "summary": "Sudan's army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+      "date": "2026-12-25"
+    },
+    {
+      "cat": "world",
+      "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+      "summary": "The UN names its first female Secretary-General — but only for two months.",
+      "source": "NPR Topics: World",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+      "date": "2026-12-25"
+    },
+    {
+      "cat": "world",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-25"
+    },
+    {
+      "cat": "ethiopia",
+      "title": "Ethiopia and Sudan tensions rise amid fears of wider regional conflict",
+      "summary": "Tensions between Ethiopia and Sudan are escalating amid accusations of cross-border military activity, raising concerns that the dispute could develop into a direct confrontation between the two neighbouring countries. Sudan has…",
+      "source": "Ethiopia Observer",
+      "url": "https://www.ethiopiaobserver.com/2026/12/24/ethiopia-and-sudan-tensions-rise-amid-fears-of-wider-regional-conflict/",
+      "date": "2026-12-24"
+    },
+    {
+      "cat": "ethiopia",
+      "title": "#News_Alert: 12 injured after heavy weapon lands near police station in #Ethiopia’s #Metema Twelve people have been admitted to Metema General Hospital, in west #Gondar zone of #Amhara regional state, after sustaining injuries when a heavy weapon landed near the town’s police station, a hospital staff member told #Addis_Standard on Friday, as heavy fighting continued around the Ethiopia-Sudan border frontier. #Sudan’s Armed Forces (SAF) said their forces had inflicted significant losses on RSF fighters in the Qallabat (Galabat) area, claiming to have destroyed combat vehicles and air defense systems. Click the link in the comments section",
+      "summary": "#News_Alert: 12 injured after heavy weapon lands near police station in #Ethiopia’s #Metema Twelve people have been admitted to Metema General Hospital, in west #Gondar zone of #Amhara regional state, after sustaining injuries…",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeklNZzUyTF9xNTBGdVBuUEtoYVJ4bG5pNUJlS1BoNlFJNHpKYjdvNE9EdGxlcnZ4RHAwWXNoa1BXNlZPQTYzWHlOVzZfTm93Q0JhZnBCSS04T0xaNGNRb05CWlFpaFM1aF84SFdUczRhVkJjdkNkMHdJUkdlaEhTX2pSMEFIRlFRNV91bDluRUhCWTdlWHhJNVlyeDl0bEN5dUwyOS1kOXF1eWs2amlIUG9lRllwQ0JSbW5SbkZCOHdzZU83X0pUZDRBd0JCSGZaRWVIQWZwVGt2cm9ra0FwWQ?oc=5",
+      "date": "2026-12-25"
+    },
+    {
+      "cat": "ethiopia",
+      "title": "Sudanese Army Says It Repelled RSF Attacks Across Ethiopian Border",
+      "summary": "Sudanese Army Says It Repelled RSF Attacks Across Ethiopian Border &nbsp;&nbsp; Modern Ghana",
+      "source": "Modern Ghana",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16bUtTM2lMdnVtaGZmdjJLZWprWFFiU215dTNKbU5ZSUZYNFJUdGliSEtJTHVZbE53dnBTMnhrNTNhUmg3eWtyMnJpc2ZDelB1TjJrUVFBYU44WGdEb0JkMDB6MkwtcTTSAVxBVV95cUxNWjJsUGpvRXZ6RTdlemFhVExIc2hGd0RSMzlvbHk4aURTMWg0WTFfQXR0dE9WdFNSa185M1lvRy1EUFNqaEFGQ1E5S0tBRl8xd2d3YmNQX1hHemE0SQ?oc=5",
+      "date": "2026-12-25"
+    },
+    {
+      "cat": "ethiopia",
+      "title": "Sudan seeks urgent UN Security Council meeting over Ethiopia claims",
+      "summary": "Sudan seeks urgent UN Security Council meeting over Ethiopia claims &nbsp;&nbsp; UA.NEWS",
+      "source": "UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSmFwY0hoNGZVanF2SkdtU1F1QlFWMG5wT2F2SktfLTFXdF9iTi1CTjQzZUUxSlJJMmo5b3pOSjljRjUyazNrdTc4SWtDUlhnTkpYaVZNSUpMd1E3emFPZnBlaXBpRVVPV1M0SlAxYWprYXJfemJVRDZrWTV4M1BfNW9kaHR5T2JidFcyc281Y215cjRyemJwOURIMjZ5VjBNa25nNHlHV2M5Z0hadlZrRDFxb3drR0Qzb0J3eWVWdzhBWWV5QXNEMzljcFM?oc=5",
+      "date": "2026-12-25"
+    },
+    {
+      "cat": "new",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "date": "2026-12-24"
+    },
+    {
+      "cat": "new",
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+      "source": "Top Technology News",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+      "date": "2026-12-24"
+    },
+    {
+      "cat": "new",
+      "title": "We finally know which neurons trigger the release of breast milk",
+      "summary": "The discovery of nipple neurons that sense suckling and induce lactation could lead to a better understanding of why some people are unable to breastfeed",
+      "source": "New Scientist",
+      "url": "https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026-12-24"
+    },
+    {
+      "cat": "new",
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "date": "2026-12-24"
+    }
+  ],
+  "by": "feeds"
+}
