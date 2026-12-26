@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-26",
+  "lead": {
+    "cat": "cyber",
+    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it…",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "date": "2026-12-26"
+  },
+  "brief": [
+    "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "2026 was the year AI pace-quitting became a thing",
+    "Russia resumes strikes across Ukraine after ceasefire ends"
+  ],
+  "stories": [
+    {
+      "cat": "ai",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "source": "AI News & Artificial Intelligence",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "date": "2026-12-26"
+    },
+    {
+      "cat": "ai",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being…",
+      "source": "AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "date": "2026-12-25"
+    },
+    {
+      "cat": "ai",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "source": "AI News & Artificial Intelligence",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "date": "2026-12-24"
+    },
+    {
+      "cat": "ai",
+      "title": "The night sky is not your server farm",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put…",
+      "source": "AI",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "date": "2026-12-24"
+    },
+    {
+      "cat": "cyber",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "date": "2026-12-25"
+    },
+    {
+      "cat": "cyber",
+      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy…",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+      "date": "2026-12-25"
+    },
+    {
+      "cat": "cyber",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "date": "2026-12-26"
+    },
+    {
+      "cat": "world",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26"
+    },
+    {
+      "cat": "world",
+      "title": "What’s happening along the Sudan-Ethiopia border?",
+      "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+      "date": "2026-12-26"
+    },
+    {
+      "cat": "world",
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+      "source": "NPR Topics: World",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "date": "2026-12-26"
+    },
+    {
+      "cat": "world",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26"
+    },
+    {
+      "cat": "ethiopia",
+      "title": "AU welcomes easing tensions between Ethiopia & Sudan",
+      "summary": "The Chairperson of the African Union Commission, Mahmoud Ali Youssouf, has welcomed signs of easing tensions between Ethiopia and Sudan following recent statements by the two governments reaffirming their commitment to…",
+      "source": "Ethiopia Observer",
+      "url": "https://www.ethiopiaobserver.com/2026/12/25/au-welcomes-easing-tensions-between-ethiopia-sudan/",
+      "date": "2026-12-25"
+    },
+    {
+      "cat": "ethiopia",
+      "title": "Sudan accuses Ethiopia of 'act of war' over alleged RSF attacks",
+      "summary": "Sudan accuses Ethiopia of 'act of war' over alleged RSF attacks &nbsp;&nbsp; The Times of India",
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRHgwUXNpMG9pNlZiR0NYRWFQUTdFc0QtV19jcFdZQWhPcG5FMF9Xa1lhV0JMMUlYZDdPaDVPR243bDdxNVdwMGU5MVVncGhBZU9XamtmVWVjaGJQUXNvQXJ5WmQzNkxHY1BpQ0xDTXR5UUlKQmFfQjRocEp6UjJyVWJBX09tLXYta3plYTVHUzVjeEprNVp2Tm56X0FWbGFFcFRpWGNBQ0hFTlB6MG51WGlaQ1UzWTdxS3NpQ1JIbFVFMDJYb1FqRUNhaWxmMkNVUFk0bUJpXzd2RkHSAeABQVVfeXFMUEwzWVF2QWM5SlhrWmZrYVQwYW1IanNycW5EY0FEeS02d21aaEF4TkU5Vk13N05NOVByUmxvbThNS3JwNXZYeXYxaXc5ZmV2V0pKdTRaTUctT3BuY2dxLUM0NFhlM0JxNVJEY2t6S1c5TFpCOFlhT2ZCR0Z3LTF3QmZNdkgyNjk5ZWZ2azhZbzNhWGR5UFdhT2UzQUdRbDJWUFdoUXY4eFJvb1VZVkNaSFNQdEs4eDMyOVFCSXhndjJ2dDB4ekRCSnlwb0RmMmJLUGZDcnlzYUlTdE5WZWNueHc?oc=5",
+      "date": "2026-12-26"
+    },
+    {
+      "cat": "ethiopia",
+      "title": "Sudan fighting prompts halt in activity in Metema",
+      "summary": "Fighting between the Sudanese Armed Forces (SAF) and the paramilitary Rapid Support Forces (RSF) in Sudan’s Gedaref State has forced residents to flee and brought activity in Metema Yohannes town to a standstill. Some residents…",
+      "source": "Ethiopia Observer",
+      "url": "https://www.ethiopiaobserver.com/2026/12/25/sudan-fighting-prompts-halt-in-activity-in-metema/",
+      "date": "2026-12-25"
+    },
+    {
+      "cat": "ethiopia",
+      "title": "Abiy Ahmed Faces Scrutiny Over Alleged RSF Camps in Ethiopia",
+      "summary": "Abiy Ahmed Faces Scrutiny Over Alleged RSF Camps in Ethiopia &nbsp;&nbsp; ClashReport",
+      "source": "ClashReport",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa2dWamF6bmhZc3hxUkM4UzkyaHFPN3B3MTh6SHN1WjcxMlZGMTNCUGxxcUtxMU84aW5PM1hCMWRDR1VWYWJlNTJ1a1RRSGFtSE9qYl9EYkdDYjBGT283WU8zXzRmOU03QkdYZ1d6RHlkVXF2UU5weWM1dUJuOTlzM1dzTnA0X0xMX2Z4R1hfa0MySnRUdzVzeTE3bzVwOFVITzJ5NlZndVlNV0NSWlNDZmRjbTBjbDh5YWdTcF9qRHRsclFRaFBVMG1GZw?oc=5",
+      "date": "2026-12-26"
+    },
+    {
+      "cat": "new",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "summary": "This holiday season, give the gift of repairability.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "date": "2026-12-25"
+    },
+    {
+      "cat": "new",
+      "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
+      "summary": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy. Scientists suspect that an ancient galactic merger may be responsible for…",
+      "source": "Top Technology News",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
+      "date": "2026-12-25"
+    },
+    {
+      "cat": "new",
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "date": "2026-12-24"
+    },
+    {
+      "cat": "new",
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "date": "2026-12-24"
+    }
+  ],
+  "by": "feeds"
+}

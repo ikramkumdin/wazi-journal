@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "days": [
     {
       "date": "2026-12-22",
@@ -20,6 +20,11 @@
       "date": "2026-12-25",
       "file": "data/days/2026-12-25.json",
       "headline": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords"
+    },
+    {
+      "date": "2026-12-26",
+      "file": "data/days/2026-12-26.json",
+      "headline": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs"
     }
   ],
   "weeks": [
